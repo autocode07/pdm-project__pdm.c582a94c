@@ -72,7 +72,7 @@ def _replace_shebang(path: Path, new_executable: bytes) -> None:
         path.write_bytes(new_content)
 
 
-class PythonLocalEnvironment(BaseEnvironment):
+class PythonLocalEnvironment():
     """A project environment that installs packages into
     the local `__pypackages__` directory(PEP 582).
     """
